@@ -111,13 +111,13 @@
             <p class="meta">
                 <strong>App Name:</strong> MRX Naamkaran - Baby Name Generator<br />
                 <strong>Package ID:</strong> com.sonulal.mrxnaamkaran.apps<br />
-                <strong>Version:</strong> 1.1.0<br />
+                <strong>Version:</strong> 1.2.0<br />
                 <strong>Effective Date:</strong> December 23, 2026
             </p>
         </div>
 
         <div class="highlight-box">
-            <strong>Summary:</strong> MRX Naamkaran is a <strong>100% Free and Ad-Free</strong> application. We do not show third-party ads, do not require account registration, do not collect sensitive personal data, do not sell user information, and do not process any payments or subscriptions.
+            <strong>Summary:</strong> MRX Naamkaran is a <strong>100% Free, Ad-Supported</strong> application powered by <strong>Google AdMob</strong> banner ads. We do not require account registration, do not collect sensitive personal data directly, do not sell user information, and do not process any payments or subscriptions.
         </div>
 
         <h2>1. Introduction</h2>
@@ -145,17 +145,23 @@
             <li>If you choose <strong>Email Support</strong>, the app only opens a pre-filled draft in your device's email client—it never sends emails automatically without your confirmation.</li>
         </ul>
 
-        <h2>4. 100% Free &amp; Ad-Free App (No Ads, No Payments)</h2>
+        <h2>4. Advertising (Google AdMob) &amp; Free Access</h2>
         <p>
-            MRX Naamkaran is completely free and contains <strong>no advertisements</strong>, no ad tracking SDKs, no in-app purchases, no paid subscriptions, and no locked features. We never request or collect credit card details, UPI IDs, bank account numbers, or billing information.
+            MRX Naamkaran is free to use and displays banner advertisements provided by <strong>Google AdMob</strong> (Google Mobile Ads SDK). We do not charge any fees, and there are no in-app purchases, paid subscriptions, or payment collection forms inside the app.
         </p>
+        <ul>
+            <li><strong>Data Processed by Google AdMob:</strong> To serve, measure, and prevent fraud in banner ads, Google AdMob and its advertising partners may automatically collect technical signals such as your device's <strong>Android Advertising ID (<code>AD_ID</code>)</strong>, IP address (for approximate location), device model/OS version, and ad interaction diagnostics.</li>
+            <li><strong>Ad Personalization &amp; Opt-Out:</strong> Depending on your region and device preferences, ads may be personalized or non-personalized. You can reset your Advertising ID or opt out of personalized advertising anytime in your Android device settings under <strong>Settings &gt; Google &gt; Ads</strong> (or <strong>Privacy &gt; Ads</strong>).</li>
+            <li><strong>Google Privacy Links:</strong> For more details on how Google handles advertising data, please review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+        </ul>
 
         <h2>5. Network Access &amp; Permissions</h2>
         <p>
-            The application requests only standard, non-invasive Android permissions required for core functionality:
+            The application requests only standard Android permissions required for core functionality and advertising:
         </p>
         <ul>
-            <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used to fetch baby name suggestions over secure HTTPS connections, power optional in-app Help &amp; Support chat replies, and check if a newer app version is available.</li>
+            <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used to fetch baby name suggestions over secure HTTPS connections, load Google AdMob banner ads, power optional in-app Help &amp; Support chat replies, and check if a newer app version is available.</li>
+            <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by the Google Mobile Ads SDK to serve and measure banner advertisements, subject to your device's advertising privacy controls.</li>
             <li><strong>Text-to-Speech (Voice Pronunciation):</strong> Uses your device's built-in Android Text-to-Speech engine to pronounce baby names aloud. No audio is recorded.</li>
         </ul>
         <p>
@@ -164,8 +170,12 @@
 
         <h2>6. Data Sharing and Third Parties</h2>
         <p>
-            We do not sell, trade, rent, or share any user data with third-party advertisers or data brokers. Anonymous search filter parameters sent to our backend service (hosted on Cloudflare Workers) and optional Help &amp; Support queries are processed strictly to deliver app functionality and are not used for ad targeting or profiling.
+            We do not sell or rent your personal information. To operate core app features and advertising, the app communicates with the following third-party services:
         </p>
+        <ul>
+            <li><strong>Google AdMob:</strong> Processes Advertising ID, approximate IP-based region, and diagnostic/ad-interaction data to deliver banner ads in accordance with Google's Privacy Policy.</li>
+            <li><strong>Google Gemini AI &amp; Cloudflare Workers:</strong> Process anonymous name-generation filter requests and optional Help &amp; Support queries strictly to return results to your device.</li>
+        </ul>
 
         <h2>7. Children's &amp; Family Privacy</h2>
         <p>
